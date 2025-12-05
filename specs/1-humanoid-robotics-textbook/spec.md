@@ -69,7 +69,7 @@ A content creator or subject matter expert updates or expands textbook content, 
 - **FR-004**: System MUST provide code samples or validated pseudocode that demonstrates concepts
 - **FR-005**: System MUST include exercises at the end of each chapter for student practice
 - **FR-006**: System MUST be published via Docusaurus for web accessibility and navigation
-- **FR-007**: System MUST integrate an OpenAI-powered RAG chatbot for content retrieval and explanation
+- **FR-007**: System MUST integrate a RAG chatbot for content retrieval and explanation
 - **FR-008**: System MUST structure content for optimal chunking and retrieval by the RAG system
 - **FR-009**: System MUST cite all factual statements with verifiable sources (papers, standards, textbooks, specs)
 - **FR-010**: System MUST follow consistent formatting for headers, equations, units (SI standard), API references, and glossary terms

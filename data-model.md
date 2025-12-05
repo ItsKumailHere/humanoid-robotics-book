@@ -63,7 +63,7 @@
 
 **Description**: Description of the example
 - Type: String (Markdown content)
-- Constraints: Required
+- Constraints: Required 
 
 **Content**: The actual example content
 - Type: String (Markdown/MDX content)

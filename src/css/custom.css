@@ -1,0 +1,51 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed for
+ * content-centric websites. To learn more, visit https://infima.dev/docs/
+ */
+
+/* Custom styles for the Humanoid Robotics Textbook */
+
+:root {
+  --ifm-color-primary: #25c2a0;
+  --ifm-color-primary-dark: #21af90;
+  --ifm-color-primary-darker: #1fa588;
+  --ifm-color-primary-darkest: #1a8870;
+  --ifm-color-primary-light: #29d5b0;
+  --ifm-color-primary-lighter: #32d8b4;
+  --ifm-color-primary-lightest: #4fddbf;
+  --ifm-code-font-size: 95%;
+}
+
+/* Custom styling for diagrams and code blocks */
+.diagram-placeholder {
+  background-color: #f0f8ff;
+  border: 1px dashed #ccc;
+  padding: 10px;
+  text-align: center;
+  color: #666;
+  margin: 10px 0;
+}
+
+/* Styling for exercises */
+.exercise-box {
+  border: 1px solid #e0e0e0;
+  border-left: 4px solid #25c2a0;
+  padding: 15px;
+  margin: 15px 0;
+  background-color: #f9f9f9;
+}
+
+.exercise-title {
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #25c2a0;
+}
+
+/* Styling for learning objectives */
+.learning-objectives {
+  background-color: #f8fff8;
+  border-left: 4px solid #4caf50;
+  padding: 15px;
+  margin: 15px 0;
+}
